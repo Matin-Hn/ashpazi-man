@@ -48,7 +48,7 @@ require_once __DIR__ . '/includes/header.php';
 
     <div class="about-image-col">
         <div class="split-media-card">
-            <img src="assets/images/about-salad.png" alt="سالاد تازه آووکادو و سبزیجات">
+            <img src="<?= e(asset_url('assets/images/about-salad.png')) ?>" alt="سالاد تازه آووکادو و سبزیجات">
             <p class="media-caption">آموزش دیداری در کنار توضیحات دقیق و دسته‌بندی منظم ۹گانه</p>
         </div>
     </div>

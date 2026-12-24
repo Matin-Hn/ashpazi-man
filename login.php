@@ -92,7 +92,7 @@ require_once __DIR__ . '/includes/header.php';
     </div>
 
     <div class="split-media-card">
-        <img src="assets/images/auth-tahchin.jpg" alt="ته‌چین زعفرانی مجلسی">
+        <img src="<?= e(asset_url('assets/images/auth-tahchin.jpg')) ?>" alt="ته‌چین زعفرانی مجلسی">
         <p class="media-caption">ورود موفق، کاربر را به صفحه قبل بازمی‌گرداند.</p>
     </div>
 </section>

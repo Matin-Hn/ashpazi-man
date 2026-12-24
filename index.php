@@ -52,7 +52,7 @@ if ($pdo instanceof PDO) {
     </div>
 
     <div class="hero-media">
-        <img src="assets/images/hero-cooking.jpg" alt="میز غذاهای اصیل ایرانی و دستورهای آشپزی من">
+        <img src="<?= e(asset_url('assets/images/hero-cooking.jpg')) ?>" alt="میز غذاهای اصیل ایرانی و دستورهای آشپزی من">
     </div>
 </section>
 
@@ -92,7 +92,7 @@ if ($pdo instanceof PDO) {
     <div class="creativity-grid">
         <article class="creativity-card accent-brown">
             <div class="creativity-thumb">
-                <img src="assets/images/recipes/ghormeh-final.jpg" alt="تصویر غذای نهایی">
+                <img src="<?= e(asset_url('assets/images/recipes/ghormeh-final.jpg')) ?>" alt="تصویر غذای نهایی">
             </div>
             <h3>۱. تصویر غذای نهایی</h3>
             <p>عکس اصلی و اشتهابرانگیز غذا در بالای صفحه و کارت‌های فهرست برای آشنایی با ظاهر نهایی.</p>
@@ -100,7 +100,7 @@ if ($pdo instanceof PDO) {
 
         <article class="creativity-card accent-amber">
             <div class="creativity-thumb">
-                <img src="assets/images/recipes/ghormeh-ingredients.jpg" alt="تصویر یک‌جای مواد اولیه">
+                <img src="<?= e(asset_url('assets/images/recipes/ghormeh-ingredients.jpg')) ?>" alt="تصویر یک‌جای مواد اولیه">
             </div>
             <h3>۲. تصویر یک‌جای مواد اولیه</h3>
             <p>نمایش ترکیبی همه مواد لازم کنار هم پیش از شروع آشپزی تا هیچ ماده اولیه‌ای فراموش نشود.</p>
@@ -108,7 +108,7 @@ if ($pdo instanceof PDO) {
 
         <article class="creativity-card accent-olive">
             <div class="creativity-thumb">
-                <img src="assets/images/recipes/ghormeh-step2.jpg" alt="تصاویر گام‌به‌گام مراحل پخت">
+                <img src="<?= e(asset_url('assets/images/recipes/ghormeh-step2.jpg')) ?>" alt="تصاویر گام‌به‌گام مراحل پخت">
             </div>
             <h3>۳. اسلایدر گام‌به‌گام مراحل پخت</h3>
             <p>چند عکس مجزا از خرد کردن، تفت دادن، ترکیب مواد و پخت به همراه توضیح دقیق هر مرحله.</p>
@@ -130,7 +130,7 @@ if ($pdo instanceof PDO) {
         <?php foreach ($featuredRecipes as $recipe): ?>
             <article class="recipe-card">
                 <a href="recipe.php?id=<?= (int)$recipe['id'] ?>" class="recipe-card-img-wrap">
-                    <img src="<?= e($recipe['cover_image'] ?: 'assets/images/recipes/ghormeh-final.jpg') ?>" alt="<?= e($recipe['title']) ?>">
+                    <img src="<?= e(asset_url($recipe['cover_image'] ?: 'assets/images/recipes/ghormeh-final.jpg')) ?>" alt="<?= e($recipe['title']) ?>">
                     <span class="recipe-cat-badge"><?= e($recipe['category_name']) ?></span>
                 </a>
                 <div class="recipe-card-body">

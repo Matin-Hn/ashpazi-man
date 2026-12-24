@@ -127,7 +127,7 @@ require_once __DIR__ . '/includes/header.php';
     </div>
 
     <div class="split-media-card">
-        <img src="assets/images/auth-pasta.png" alt="پاستا پنه آلفردو">
+        <img src="<?= e(asset_url('assets/images/auth-pasta.png')) ?>" alt="پاستا پنه آلفردو">
         <p class="media-caption">پس از ثبت‌نام، حساب کاربری ساخته می‌شود و می‌توانید دیدگاه، امتیاز و علاقه‌مندی ثبت کنید.</p>
     </div>
 </section>

@@ -74,7 +74,7 @@ require_once __DIR__ . '/includes/header.php';
     </div>
 
     <div class="split-media-card">
-        <img src="assets/images/contact-cake.png" alt="کیک شکلاتی خیس خانگی">
+        <img src="<?= e(asset_url('assets/images/contact-cake.png')) ?>" alt="کیک شکلاتی خیس خانگی">
         <p class="media-caption">راه‌های ارتباطی: ایمیل، تلفن و ارسال پیام از طریق سایت</p>
     </div>
 </section>

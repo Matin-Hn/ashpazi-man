@@ -6,6 +6,23 @@ function e(?string $value): string
     return htmlspecialchars((string)$value, ENT_QUOTES, 'UTF-8');
 }
 
+function asset_url(string $path): string
+{
+    if (preg_match('#^(?:[a-z][a-z0-9+.-]*:|//)#i', $path)) {
+        return $path;
+    }
+
+    $path = ltrim($path, '/');
+    // Keep images working for databases seeded before the filename was corrected.
+    if ($path === 'assets/images/recipes/zereshk-final.png') {
+        $path = 'assets/images/recipes/zereshk-final.jpg';
+    }
+
+    // Entry scripts live at the app root, even when the URL continues with PATH_INFO.
+    $scriptDirectory = dirname($_SERVER['SCRIPT_NAME'] ?? '/index.php');
+    return rtrim($scriptDirectory, '/') . '/' . $path;
+}
+
 function fa_num($value): string
 {
     $en = ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '.'];

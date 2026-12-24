@@ -386,7 +386,7 @@ INSERT INTO `recipe_images` (`recipe_id`, `image_type`, `image_path`, `title`, `
 (1, 'step', 'assets/images/recipes/ghormeh-step2.jpg', 'مرحله ۲: تفت دادن سبزی خورشتی', 'سرخ کردن سبزی معطر با حرارت ملایم تا تیره و خوش‌عطر شود', 4),
 (1, 'step', 'assets/images/recipes/ghormeh-step3.jpg', 'مرحله ۳: جاافتادن خورش با لوبیا و لیموعمانی', 'پخت آرام خورش قورمه‌سبزی در قابلمه تا انداختن روغن', 5),
 -- 2. زرشک‌پلو با مرغ
-(2, 'final', 'assets/images/recipes/zereshk-final.png', 'تصویر غذای نهایی: زرشک‌پلو با مرغ مجلسی', 'پلو زعفرانی با زرشک یاقوتی و مرغ سس‌دار', 1),
+(2, 'final', 'assets/images/recipes/zereshk-final.jpg', 'تصویر غذای نهایی: زرشک‌پلو با مرغ مجلسی', 'پلو زعفرانی با زرشک یاقوتی و مرغ سس‌دار', 1),
 (2, 'ingredients', 'assets/images/recipes/zereshk-ingredients.png', 'تصویر یک‌جای مواد اولیه زرشک‌پلو', 'برنج، مرغ، زرشک، زعفران دم‌کرده، کره و رب گوجه‌فرنگی کنار هم', 2),
 (2, 'step', 'assets/images/recipes/ghormeh-step1.jpg', 'مرحله ۱: تفت دادن پیاز و ادویه', 'طلایی کردن پیاز برای پایه‌گذاری طعم مرغ', 3),
 (2, 'step', 'assets/images/recipes/zereshk-step2.png', 'مرحله ۲: پخت مرغ در سس زعفران و رب', 'مرغ در حال جاافتادن درون سس خوش‌رنگ زعفرانی', 4),

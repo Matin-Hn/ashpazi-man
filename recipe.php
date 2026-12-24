@@ -220,7 +220,7 @@ $totalSlides = count($images);
                     $badgeText = $typeLabels[$img['image_type']] ?? 'تصویر دستور پخت';
                 ?>
                     <figure class="slide-item slide-<?= $i ?>">
-                        <img src="<?= e($img['image_path']) ?>" alt="<?= e($img['alt_text']) ?>">
+                        <img src="<?= e(asset_url($img['image_path'])) ?>" alt="<?= e($img['alt_text']) ?>">
                         <span class="slide-type-badge type-<?= e($img['image_type']) ?>"><?= e($badgeText) ?></span>
                         <span class="slide-counter"><?= fa_num($i + 1) ?> از <?= fa_num($totalSlides) ?></span>
 
@@ -246,7 +246,7 @@ $totalSlides = count($images);
                 <div class="slider-thumbs">
                     <?php foreach ($images as $i => $img): ?>
                         <label for="slide-<?= $i ?>" class="thumb-item thumb-<?= $i ?>" title="<?= e($img['title']) ?>">
-                            <img src="<?= e($img['image_path']) ?>" alt="<?= e($img['alt_text']) ?>">
+                            <img src="<?= e(asset_url($img['image_path'])) ?>" alt="<?= e($img['alt_text']) ?>">
                             <span class="thumb-label"><?= e($typeLabels[$img['image_type']] ?? 'تصویر') ?></span>
                         </label>
                     <?php endforeach; ?>
@@ -348,7 +348,7 @@ $totalSlides = count($images);
                     </div>
                     <?php if (!empty($step['image_path'])): ?>
                         <div class="step-photo">
-                            <img src="<?= e($step['image_path']) ?>" alt="مرحله <?= fa_num((int)$step['step_number']) ?>: <?= e($step['title']) ?>">
+                            <img src="<?= e(asset_url($step['image_path'])) ?>" alt="مرحله <?= fa_num((int)$step['step_number']) ?>: <?= e($step['title']) ?>">
                         </div>
                     <?php endif; ?>
                 </article>

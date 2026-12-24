@@ -196,7 +196,7 @@ $headingTitle = $currentCategory ? $currentCategory['name'] : 'همه دستور
             <?php $isFav = in_array($recipe['id'], $userFavIds); ?>
             <article class="recipe-row-card">
                 <a href="recipe.php?id=<?= (int)$recipe['id'] ?>" class="recipe-row-thumb">
-                    <img src="<?= e($recipe['cover_image'] ?: 'assets/images/recipes/ghormeh-final.jpg') ?>" alt="<?= e($recipe['title']) ?>">
+                    <img src="<?= e(asset_url($recipe['cover_image'] ?: 'assets/images/recipes/ghormeh-final.jpg')) ?>" alt="<?= e($recipe['title']) ?>">
                 </a>
 
                 <div class="recipe-row-info">

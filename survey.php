@@ -88,7 +88,7 @@ require_once __DIR__ . '/includes/header.php';
 
     <div class="split-media-card survey-media-wrap">
         <div class="floating-survey-badge">کامنت عالیه! ♡ ★★★★★</div>
-        <img src="assets/images/survey-kebab.png" alt="چلوکباب کوبیده با برنج زعفرانی">
+        <img src="<?= e(asset_url('assets/images/survey-kebab.png')) ?>" alt="چلوکباب کوبیده با برنج زعفرانی">
         <p class="media-caption">پاسخ‌ها در پایگاه داده ذخیره و برای مدیر قابل مشاهده‌اند.</p>
     </div>
 </section>

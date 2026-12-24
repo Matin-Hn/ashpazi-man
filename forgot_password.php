@@ -65,7 +65,7 @@ require_once __DIR__ . '/includes/header.php';
     </div>
 
     <div class="split-media-card">
-        <img src="assets/images/auth-tahchin.jpg" alt="ته‌چین زعفرانی">
+        <img src="<?= e(asset_url('assets/images/auth-tahchin.jpg')) ?>" alt="ته‌چین زعفرانی">
         <p class="media-caption">امنیت و دسترسی آسان به حساب کاربری در آشپزی من</p>
     </div>
 </section>
